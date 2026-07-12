@@ -839,9 +839,7 @@ var recipes = [
 function loadRecipe(recipe) {
   document.getElementById("recipeName").textContent = recipe.name;
   document.getElementById("recipeDesc").textContent = recipe.desc;
-  document.getElementById(
-    "ratingText"
-  ).textContent = `${recipe.rating} (${recipe.reviews} reviews)`;
+  document.getElementById("ratingText").textContent = `${recipe.rating} (${recipe.reviews} reviews)`;
   document.getElementById("prepTime").textContent = recipe.prepTime;
   document.getElementById("cookTime").textContent = recipe.cookTime;
   document.getElementById("servings").textContent = recipe.servings;
